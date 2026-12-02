@@ -3,13 +3,14 @@ package com.noctalis;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.tags.BlockTags;
+import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.PickaxeItem;
 import net.minecraft.world.item.SwordItem;
 import net.minecraft.world.item.Tier;
 import net.minecraft.world.item.crafting.Ingredient;
-import net.neoforged.neoforge.common.DeferredSpawnEgg;
+import net.neoforged.neoforge.common.DeferredSpawnEggItem;
 import net.neoforged.neoforge.common.SimpleTier;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredItem;
@@ -32,10 +33,10 @@ public class ModItems {
     public static final DeferredItem<Item> GIVRITE_SHARD = ITEMS.registerSimpleItem("givrite_shard");
 
     // Blocs
-    public static final DeferredItem<Item> NOCTIUM_ORE = ITEMS.registerSimpleBlockItem("noctium_ore", ModBlocks.NOCTIUM_ORE);
-    public static final DeferredItem<Item> LUMINE_ORE = ITEMS.registerSimpleBlockItem("lumine_ore", ModBlocks.LUMINE_ORE);
-    public static final DeferredItem<Item> CENDRITE_ORE = ITEMS.registerSimpleBlockItem("cendrite_ore", ModBlocks.CENDRITE_ORE);
-    public static final DeferredItem<Item> GIVRITE_ORE = ITEMS.registerSimpleBlockItem("givrite_ore", ModBlocks.GIVRITE_ORE);
+    public static final DeferredItem<BlockItem> NOCTIUM_ORE = ITEMS.registerSimpleBlockItem("noctium_ore", ModBlocks.NOCTIUM_ORE);
+    public static final DeferredItem<BlockItem> LUMINE_ORE = ITEMS.registerSimpleBlockItem("lumine_ore", ModBlocks.LUMINE_ORE);
+    public static final DeferredItem<BlockItem> CENDRITE_ORE = ITEMS.registerSimpleBlockItem("cendrite_ore", ModBlocks.CENDRITE_ORE);
+    public static final DeferredItem<BlockItem> GIVRITE_ORE = ITEMS.registerSimpleBlockItem("givrite_ore", ModBlocks.GIVRITE_ORE);
 
     // Outils
     public static final DeferredItem<Item> NOCTIUM_SWORD = ITEMS.register("noctium_sword",
@@ -52,7 +53,7 @@ public class ModItems {
             () -> new EchoCrystalItem(new Item.Properties().stacksTo(1)));
 
     public static final DeferredItem<Item> ECLIPSE_GUARDIAN_SPAWN_EGG = ITEMS.register("eclipse_guardian_spawn_egg",
-            () -> new DeferredSpawnEgg(ModEntities.ECLIPSE_GUARDIAN, 0x1b1448, 0x9a85ff, new Item.Properties()));
+            () -> new DeferredSpawnEggItem(ModEntities.ECLIPSE_GUARDIAN, 0x1b1448, 0x9a85ff, new Item.Properties()));
 
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> TAB = TABS.register("noctalis",
             () -> CreativeModeTab.builder()

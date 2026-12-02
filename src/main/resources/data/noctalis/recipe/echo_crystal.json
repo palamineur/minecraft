@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:ender_pearl"
+    },
+    {
+      "item": "noctalis:lumine_dust"
+    },
+    {
+      "item": "noctalis:cendrite_ingot"
+    },
+    {
+      "item": "noctalis:givrite_shard"
+    }
+  ],
+  "result": {
+    "id": "noctalis:echo_crystal",
+    "count": 1
+  }
+}

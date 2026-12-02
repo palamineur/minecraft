@@ -1,0 +1,44 @@
+package com.noctalis.client;
+
+import com.mojang.blaze3d.vertex.PoseStack;
+import com.noctalis.EclipseGuardian;
+import com.noctalis.ModEntities;
+import com.noctalis.Noctalis;
+
+import net.minecraft.client.model.HumanoidModel;
+import net.minecraft.client.model.geom.ModelLayers;
+import net.minecraft.client.renderer.entity.EntityRendererProvider;
+import net.minecraft.client.renderer.entity.HumanoidMobRenderer;
+import net.minecraft.resources.ResourceLocation;
+import net.neoforged.api.distmarker.Dist;
+import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.neoforge.client.event.EntityRenderersEvent;
+
+@EventBusSubscriber(modid = Noctalis.MODID, bus = EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
+public class ClientEvents {
+    @SubscribeEvent
+    public static void registerRenderers(EntityRenderersEvent.RegisterRenderers event) {
+        event.registerEntityRenderer(ModEntities.ECLIPSE_GUARDIAN.get(), GuardianRenderer::new);
+    }
+
+    /** Silhouette humanoide agrandie, avec sa propre texture. */
+    static class GuardianRenderer extends HumanoidMobRenderer<EclipseGuardian, HumanoidModel<EclipseGuardian>> {
+        private static final ResourceLocation TEXTURE =
+                ResourceLocation.fromNamespaceAndPath(Noctalis.MODID, "textures/entity/eclipse_guardian.png");
+
+        GuardianRenderer(EntityRendererProvider.Context context) {
+            super(context, new HumanoidModel<>(context.bakeLayer(ModelLayers.ZOMBIE)), 0.9f);
+        }
+
+        @Override
+        public ResourceLocation getTextureLocation(EclipseGuardian entity) {
+            return TEXTURE;
+        }
+
+        @Override
+        protected void scale(EclipseGuardian entity, PoseStack poseStack, float partialTickTime) {
+            poseStack.scale(1.8f, 1.8f, 1.8f);
+        }
+    }
+}

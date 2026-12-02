@@ -1,0 +1,23 @@
+{
+  "itemGroup.noctalis": "Noctalis",
+  "block.noctalis.noctium_ore": "Minerai de Noctium",
+  "block.noctalis.lumine_ore": "Minerai de Lumine",
+  "block.noctalis.cendrite_ore": "Minerai de Cendrite",
+  "block.noctalis.givrite_ore": "Minerai de Givrite",
+  "item.noctalis.noctium_ingot": "Lingot de Noctium",
+  "item.noctalis.lumine_dust": "Poudre de Lumine",
+  "item.noctalis.cendrite_ingot": "Lingot de Cendrite",
+  "item.noctalis.givrite_shard": "Éclat de Givrite",
+  "item.noctalis.noctium_sword": "Épée de Noctium",
+  "item.noctalis.noctium_pickaxe": "Pioche de Noctium",
+  "item.noctalis.moon_shard": "Éclat de Lune",
+  "item.noctalis.echo_crystal": "Cristal d'Écho",
+  "item.noctalis.eclipse_guardian_spawn_egg": "Œuf d'apparition du Gardien Éclipsé",
+  "entity.noctalis.eclipse_guardian": "Le Gardien Éclipsé",
+  "message.noctalis.no_dimension": "La dimension Noctalis est introuvable.",
+  "message.noctalis.echo_start": "Enregistrement… (20 s) Casse des blocs. Accroupi + clic droit pour arrêter.",
+  "message.noctalis.echo_saved": "Écho enregistré : %s blocs. Clic droit sur un bloc pour poser un double.",
+  "message.noctalis.echo_empty": "Aucun enregistrement. Accroupi + clic droit pour commencer.",
+  "message.noctalis.echo_limit": "Tu as déjà 3 doubles actifs.",
+  "message.noctalis.echo_play": "Le double rejoue ton enregistrement."
+}

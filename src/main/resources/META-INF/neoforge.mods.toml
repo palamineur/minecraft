@@ -1,0 +1,26 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "noctalis"
+version = "1.0.0"
+displayName = "Noctalis"
+description = '''
+Une dimension crepusculaire avec quatre biomes, des minerais inedits,
+un boss et l'Echo, une mecanique qui rejoue vos actions.
+'''
+
+[[dependencies.noctalis]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.noctalis]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"

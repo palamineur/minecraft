@@ -1,0 +1,23 @@
+{
+  "itemGroup.noctalis": "Noctalis",
+  "block.noctalis.noctium_ore": "Noctium Ore",
+  "block.noctalis.lumine_ore": "Lumine Ore",
+  "block.noctalis.cendrite_ore": "Cendrite Ore",
+  "block.noctalis.givrite_ore": "Givrite Ore",
+  "item.noctalis.noctium_ingot": "Noctium Ingot",
+  "item.noctalis.lumine_dust": "Lumine Dust",
+  "item.noctalis.cendrite_ingot": "Cendrite Ingot",
+  "item.noctalis.givrite_shard": "Givrite Shard",
+  "item.noctalis.noctium_sword": "Noctium Sword",
+  "item.noctalis.noctium_pickaxe": "Noctium Pickaxe",
+  "item.noctalis.moon_shard": "Moon Shard",
+  "item.noctalis.echo_crystal": "Echo Crystal",
+  "item.noctalis.eclipse_guardian_spawn_egg": "Eclipse Guardian Spawn Egg",
+  "entity.noctalis.eclipse_guardian": "The Eclipse Guardian",
+  "message.noctalis.no_dimension": "The Noctalis dimension was not found.",
+  "message.noctalis.echo_start": "Recording… (20 s) Break blocks. Sneak + right click to stop.",
+  "message.noctalis.echo_saved": "Echo saved: %s blocks. Right click a block to place a double.",
+  "message.noctalis.echo_empty": "Nothing recorded. Sneak + right click to start.",
+  "message.noctalis.echo_limit": "You already have 3 active doubles.",
+  "message.noctalis.echo_play": "The double is replaying your recording."
+}

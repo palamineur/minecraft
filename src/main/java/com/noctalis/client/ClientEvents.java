@@ -5,10 +5,8 @@ import com.noctalis.EclipseGuardian;
 import com.noctalis.ModEntities;
 import com.noctalis.Noctalis;
 
-import net.minecraft.client.model.HumanoidModel;
-import net.minecraft.client.model.geom.ModelLayers;
 import net.minecraft.client.renderer.entity.EntityRendererProvider;
-import net.minecraft.client.renderer.entity.HumanoidMobRenderer;
+import net.minecraft.client.renderer.entity.MobRenderer;
 import net.minecraft.resources.ResourceLocation;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
@@ -18,17 +16,22 @@ import net.neoforged.neoforge.client.event.EntityRenderersEvent;
 @EventBusSubscriber(modid = Noctalis.MODID, bus = EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
 public class ClientEvents {
     @SubscribeEvent
+    public static void registerLayers(EntityRenderersEvent.RegisterLayerDefinitions event) {
+        event.registerLayerDefinition(EclipseGuardianModel.LAYER, EclipseGuardianModel::createBodyLayer);
+    }
+
+    @SubscribeEvent
     public static void registerRenderers(EntityRenderersEvent.RegisterRenderers event) {
         event.registerEntityRenderer(ModEntities.ECLIPSE_GUARDIAN.get(), GuardianRenderer::new);
     }
 
-    /** Silhouette humanoide agrandie, avec sa propre texture. */
-    static class GuardianRenderer extends HumanoidMobRenderer<EclipseGuardian, HumanoidModel<EclipseGuardian>> {
+    /** Rendu du Gardien Eclipse avec son modele personnalise. */
+    static class GuardianRenderer extends MobRenderer<EclipseGuardian, EclipseGuardianModel> {
         private static final ResourceLocation TEXTURE =
                 ResourceLocation.fromNamespaceAndPath(Noctalis.MODID, "textures/entity/eclipse_guardian.png");
 
         GuardianRenderer(EntityRendererProvider.Context context) {
-            super(context, new HumanoidModel<>(context.bakeLayer(ModelLayers.ZOMBIE)), 0.9f);
+            super(context, new EclipseGuardianModel(context.bakeLayer(EclipseGuardianModel.LAYER)), 0.9f);
         }
 
         @Override

@@ -23,7 +23,7 @@ Installe NeoForge 1.21.1, puis copie le .jar dans le dossier `mods`.
 - Epee et pioche de Noctium
 - Dimension Noctalis avec 4 biomes (foret, desert de cendres, plaines d'aurore, marais de cristal)
 - Eclat de Lune : clic droit pour aller dans Noctalis et revenir (recette : 2 eclats d'amethyste, 1 perle de l'Ender, 1 diamant)
-- Gardien Eclipse : boss en 3 phases (oeuf d'apparition dans l'onglet creatif, ou `/summon noctalis:eclipse_guardian`)
+- Gardien Eclipse : boss en 3 phases (oeuf d apparition dans l onglet creatif, ou `/summon noctalis:eclipse_guardian`)
 - Cristal d'Echo : accroupi + clic droit = enregistrer 20 s de blocs casses ; clic droit sur un bloc = poser un double qui rejoue
 
 ## Pas encore fait (annonce sur le site mais absent du code)
